@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --bg: #0c0c0f;
+  --bg-alt: #14141a;
+  --text: #f6f5f2;
+  --accent: #9dd7ff;
+  --panel: rgba(255, 255, 255, 0.03);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+main {
+  padding: 4rem 8vw 5rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.hero {
+  text-align: left;
+  margin-bottom: 2.5rem;
+}
+
+.hero .eyebrow {
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0 0 0.75rem;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 4.25rem);
+  margin: 0;
+}
+
+.hero .lede {
+  font-size: 1.25rem;
+  margin-top: 0.75rem;
+  line-height: 1.6;
+}
+
+.hero .cta {
+  margin-top: 1.5rem;
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 1.75rem;
+}
+
+.panel p {
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-top: 1rem;
+}
+
+.grid article {
+  padding: 1.3rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.grid h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+@media (max-width: 520px) {
+  main {
+    padding: 3rem 6vw 4rem;
+  }
+
+  .panel {
+    padding: 1.75rem;
+  }
+}
